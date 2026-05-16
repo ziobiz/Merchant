@@ -1,0 +1,193 @@
+ {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px
+}
+BODY {
+	BACKGROUND: #e6e6e6; FONT: 12px/1.5em Arial, Helvetica, sans-serif; COLOR: #2f2f2f; min-width: 800px
+}
+BODY.html-body-popup {
+	min-width: 300px
+}
+A {
+	COLOR: #ea7601; TEXT-DECORATION: underline
+}
+A:hover {
+	COLOR: #ea7601; TEXT-DECORATION: underline
+}
+A IMG {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-RIGHT-WIDTH: 0px
+}
+H1 {
+	MARGIN-BOTTOM: 0.5em; LINE-HEIGHT: 1.4em
+}
+H2 {
+	MARGIN-BOTTOM: 0.5em; LINE-HEIGHT: 1.4em
+}
+H3 {
+	MARGIN-BOTTOM: 0.5em; LINE-HEIGHT: 1.4em
+}
+H4 {
+	MARGIN-BOTTOM: 0.5em; LINE-HEIGHT: 1.4em
+}
+H2 {
+	FONT-SIZE: 1.7em
+}
+H3 {
+	FONT-SIZE: 1.25em; MARGIN-BOTTOM: 0.5em; COLOR: #253033
+}
+H4 {
+	FONT-SIZE: 1.05em; MARGIN-BOTTOM: 0.6em; COLOR: #494848
+}
+H5 {
+	FONT-SIZE: 1.05em
+}
+H6 {
+	FONT-SIZE: 1em
+}
+H1 A {
+	FONT-WEIGHT: normal
+}
+H1 A:hover {
+	FONT-WEIGHT: normal
+}
+H2 A {
+	FONT-WEIGHT: normal
+}
+H2 A:hover {
+	FONT-WEIGHT: normal
+}
+H3 A {
+	FONT-WEIGHT: normal
+}
+H3 A:hover {
+	FONT-WEIGHT: normal
+}
+H4 A {
+	FONT-WEIGHT: normal
+}
+H4 A:hover {
+	FONT-WEIGHT: normal
+}
+TH {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; TEXT-ALIGN: left
+}
+TD {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px
+}
+P {
+	MARGIN-BOTTOM: 0.5em
+}
+ADDRESS {
+	MARGIN-BOTTOM: 0.5em
+}
+ADDRESS {
+	FONT-STYLE: normal
+}
+CITE {
+	FONT-SIZE: 10px; FONT-STYLE: normal
+}
+Q:unknown {
+	content: ''
+}
+Q:unknown {
+	content: ''
+}
+FORM {
+	DISPLAY: inline
+}
+FIELDSET {
+	BORDER-TOP-STYLE: none; BORDER-RIGHT-STYLE: none; BORDER-LEFT-STYLE: none; BORDER-BOTTOM-STYLE: none
+}
+LEGEND {
+	DISPLAY: none
+}
+LABEL {
+	COLOR: #333
+}
+INPUT {
+	VERTICAL-ALIGN: middle
+}
+SELECT {
+	VERTICAL-ALIGN: middle
+}
+TEXTAREA {
+	OVERFLOW: auto
+}
+DT {
+	DISPLAY: block
+}
+SMALL {
+	FONT-SIZE: 0.9em
+}
+BIG {
+	FONT-SIZE: 1.25em
+}
+HR {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: #d3d3d3; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: hidden; HEIGHT: 1px; BORDER-RIGHT-WIDTH: 0px
+}
+:unknown {
+	outline: 0
+}
+
+
+.login-container {
+	PADDING-LEFT: 32px; MARGIN: 170px auto; WIDTH: 581px; TEXT-ALIGN: center
+}
+.login-box {
+	POSITION: relative
+}
+.login-form {
+	PADDING-RIGHT: 57px; PADDING-LEFT: 57px; BACKGROUND: url(login_box_bg.jpg) no-repeat; PADDING-BOTTOM: 35px; PADDING-TOP: 27px; TEXT-ALIGN: left
+}
+.login-form #messages {
+	MARGIN: 0px 17px 0px 0px
+}
+.login-form .input-left {
+	FLOAT: left; WIDTH: 50%
+}
+.login-form .input-right {
+	FLOAT: right; WIDTH: 50%
+}
+.login-form .input-box INPUT.input-text {
+	WIDTH: 94%
+}
+.login-form .input-box INPUT.forgot-password {
+	WIDTH: 100%
+}
+.login-form H2 {
+	FONT-WEIGHT: normal; FONT-SIZE: 1.7em
+}
+.login-form LABEL {
+	FONT-WEIGHT: bold
+}
+.login-form .form-buttons {
+	CLEAR: both; MARGIN: 12px 0px 0px; TEXT-ALIGN: right
+}
+.login-box .bottom {
+	BACKGROUND: url(login_box_bottom.jpg) no-repeat; OVERFLOW: hidden; WIDTH: 581px; HEIGHT: 5px
+}
+.login-container .legal {
+	PADDING-RIGHT: 8px; PADDING-LEFT: 8px; FONT-SIZE: 0.95em; BACKGROUND: url(login_box_legal_bg.gif) no-repeat; PADDING-BOTTOM: 5px; MARGIN: 0px; PADDING-TOP: 8px
+}
+.login-form .validation-advice {
+	MARGIN: 0px 17px 0px 0px
+}
+.login-form .forgot-link {
+	MARGIN: 0px 17px 0px 0px; TEXT-ALIGN: right
+}
+
+#page-login {
+	BACKGROUND: #f8f8f8; TEXT-ALIGN: center
+}
+
+.dashboard-container {
+	BORDER-RIGHT: #ccc 1px solid; BORDER-TOP: #ccc 1px solid; BORDER-LEFT: #ccc 1px solid; BORDER-BOTTOM: #ccc 1px solid
+}
+.dashboard-container .switcher {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; MARGIN-BOTTOM: 0px; BORDER-RIGHT-WIDTH: 0px
+}
+.clear:unknown {
+	CLEAR: both; DISPLAY: block; FONT-SIZE: 0px; VISIBILITY: hidden; LINE-HEIGHT: 0; HEIGHT: 0px; content: "."
+}
+.form-button {
+	BORDER-RIGHT: #a04300 1px solid; PADDING-RIGHT: 7px; BORDER-TOP: #ed6502 1px solid; PADDING-LEFT: 7px; BACKGROUND: url(images/btn_bg.gif) #ffac47 repeat-x 0px 100%; PADDING-BOTTOM: 1px; FONT: bold 12px arial, helvetica, sans-serif; BORDER-LEFT: #ed6502 1px solid; CURSOR: pointer; COLOR: #fff; PADDING-TOP: 0px; BORDER-BOTTOM: #a04300 1px solid; WHITE-SPACE: nowrap; TEXT-ALIGN: center! important
+}

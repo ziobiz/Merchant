@@ -1,0 +1,22 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local env overrides (keep secrets out of git when you migrate)
+.env
+.env.*
+*.local.php
+
+# Logs / temp
+*.log
+/tmp/
+/cache/
+
+# Composer / Node (if added later)
+/vendor/
+node_modules/

